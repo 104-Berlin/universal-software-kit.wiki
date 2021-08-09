@@ -1,5 +1,5 @@
 UI Events: 
-*EMouseMoveEvent
-*EMouseClickEvent
-*EMouseDragEvent
-*ETextChangeEvent
+* EMouseMoveEvent
+* EMouseClickEvent
+* EMouseDragEvent
+* ETextChangeEvent
