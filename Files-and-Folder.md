@@ -151,7 +151,7 @@ for (auto& pathFilePair : fileCollection)
 
 #### Read/Write to disk
 
-You can write the complete data of the `EFileCollection` into an `ESharedBuffer` with `GetCompleteBuffer`
+You can serialize the `EFileCollection` into an `ESharedBuffer` to store it in memory or send it to a server.
 
 ```C++
 ESharedBuffer collectionBuffer = fileCollection.GetCompleteBuffer(); // Writes all files into a single buffer
