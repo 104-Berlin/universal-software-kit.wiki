@@ -1,7 +1,7 @@
 # `Path`
 In the `Path` namespace are some helpfull helper function for creating paths.
 
-To joinst multiple folders together. Use the `kPathSeparator` to combine folder strings.
+To joins multiple folders together. Use the `kPathSeparator` to combine folder strings.
 
 ```C++
 Path::Join(...path)
