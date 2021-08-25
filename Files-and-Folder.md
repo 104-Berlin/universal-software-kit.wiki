@@ -94,7 +94,7 @@ file.SetFileAsString(someString); // Writes a string to memory
 #### Read/Write bytes
 When dealing with byte files the `EFile` offers a simple solution.
 Just call `LoadToMemory` and the file content will be saved into the file object.
-If you want to clear to memory of the `EFile` just class `DisposeMemory`
+If you want to clear to memory of the `EFile` just call `DisposeMemory`. The memory will automatically be released when the `EFile` is destroyed.
 
 ```C++
 file.LoadToMemory();
